@@ -1,6 +1,6 @@
 Welcome to the TP-Admin-V2.0 wiki!
 ##目录
-* 我的面板
+* [我的面板](https://github.com/476552238li/TP-Admin-V2.0/wiki/%E6%88%91%E7%9A%84%E9%9D%A2%E6%9D%BF)
     * 个人信息
         * 默认首页
         * 密码修改
