@@ -1,4 +1,3 @@
-Welcome to the TP-Admin-V2.0 wiki!
 # TP-Admin #
 系统以Thinkphp为底层框架，融合PHPCMS思想进行开发建立的一个大型的系统后台；以模块化开发方式做为功能开发形式；框架易于功能扩展，代码维护，优秀的二次开发能力，可满足所有网站的应用需求。
 
@@ -28,9 +27,9 @@ TP-Admin 拥有超强的自定义模型和字段功能；把系统灵活度发�
 
   [ Apache ]
 
-  * httpd.conf配置文件中加载了mod_rewrite.so模块;
-  * AllowOverride None 将None改为 All;
-  * 把下面的内容保存为.htaccess文件放到应用入口文件的同级目录下;
+   * httpd.conf配置文件中加载了mod_rewrite.so模块;
+   * AllowOverride None 将None改为 All;
+   * 把下面的内容保存为.htaccess文件放到应用入口文件的同级目录下;
 
     `<IfModule mod_rewrite.c>
         RewriteEngine on
